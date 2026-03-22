@@ -133,7 +133,7 @@ main h3 {
 
 main p {
     font: normal 1.2em/1.5 var(--standartFont);
-    text-indent: 4em;
+    text-indent: 2em;
     text-align: justify;
 
     margin: 16px 0px 16px 0px;
